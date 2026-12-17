@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you reference Talisman Earth Corp's public governance frameworks, open-science schemas, or methodological documentation in academic, federal grant, or institutional publications, please cite using the metadata below."
+type: software
+title: "Talisman Earth Corp — Corporate Governance, Indigenous Data Sovereignty & Open-Science Standards"
+abstract: "Public corporate governance, Indigenous data sovereignty (UNDRIP Art. 31, CARE Principles, NIH NOT-OD-21-013 / NOT-OD-22-214, and technical support for First Nations partners exercising OCAP®), de-identified observational research privacy, responsible AI, and WCAG 2.2 Level AAA accessibility standards published by Talisman Earth Corp."
+authors:
+  - name: "Talisman Earth Corp"
+    address: "3879 E 120th Ave #173"
+    city: "Thornton"
+    region: "CO"
+    post-code: "80233-1658"
+    country: "US"
+    email: "hello@talismanearth.org"
+    website: "https://talismanearth.org"
+contact:
+  - name: "Talisman Earth Corp"
+    email: "hello@talismanearth.org"
+    website: "https://talismanearth.org"
+version: "2026.12"
+date-released: "2026-12-16"
+url: "https://talismanearth.org"
+repository-code: "https://github.com/TalismanEarthCorp/.github"
+license: "LicenseRef-TalismanEarth-Proprietary-2026"
+keywords:
+  - "applied computational research"
+  - "Indigenous data sovereignty"
+  - "CARE Principles"
+  - "biogenic carbon accounting"
+  - "observational caregiver research"
+  - "neuro-inclusive accessibility"
+  - "single-tenant sovereign software"
